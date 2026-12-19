@@ -1,0 +1,14 @@
+{
+  "name": "little-light",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "微光 · LITTLE LIGHT — a tiny time-echo puzzle with a global leaderboard.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
